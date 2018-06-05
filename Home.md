@@ -15,26 +15,28 @@ Runnable
 TriggerPort
 ServerClientPort
 SenderReceiverPort
+interface HandlerInterface
+
 
 ## BSW
+abstract ActuatorSensor(Port)
 TasterHandler
-Taster(Port)
+Taster //ActuatorSensor, in TasterHandler
 MotorHandler
-Motor(Port)
+Motor //ActuatorSensor, in MotorHandler
 UltraschallHandler
-Ultraschall(Port)
+Ultraschall //ActuatorSensor, in UltraschallHandler
 JoystickHandler
 interface ADCInterface
-intADC(Port)
-externADC(address)
-I2CHandler(Port)
+intADC //ActuatorSensor, in ADCInterface
+externADC(address) //in ADCInterface
+I2CHandler //ActuatorSensor
 DisplayHandler
 LEDHandler
-LEDPort(address, indx)
+LEDPort(address, indx) //in LEDHandler
 CommunicatonManager(bt_address, master/slave)
+SoundHandler
+Brick/OSEKSystem
 
-
-
-## OIL
 
 ## OSEK

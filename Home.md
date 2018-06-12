@@ -27,9 +27,12 @@ Welcome to the OTHR_AUTOSARSS18 wiki!
 * UltraschallHandler
 * Ultraschall //ActuatorSensor, in UltraschallHandler
 * JoystickHandler
+* interface DIOInterface
+* //internDIO // ActuatorSensor, in DIOInterface
+* //externDIO(address) //in DIOInterface
 * interface ADCInterface
-* intADC //ActuatorSensor, in ADCInterface
-* externADC(address) //in ADCInterface
+* //internADC //ActuatorSensor, in ADCInterface
+* //externADC(address) //in ADCInterface
 * I2CHandler //ActuatorSensor
 * DisplayHandler
 * LEDHandler
